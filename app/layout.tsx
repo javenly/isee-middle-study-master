@@ -25,16 +25,16 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'ISEE Middle Study Master',
+  title: 'ISEE Middle VocabMaster',
   description: 'Master ISEE Middle (Grades 7–8) vocabulary and synonyms with spaced flashcards, Wordbank priorities, and study games.',
   openGraph: {
-    title: 'ISEE Middle Study Master',
+    title: 'ISEE Middle VocabMaster',
     description: 'Master ISEE Middle (Grades 7–8) vocabulary and synonyms with spaced flashcards, Wordbank priorities, and study games.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ISEE Middle Study Master',
+    title: 'ISEE Middle VocabMaster',
     description: 'Master ISEE Middle (Grades 7–8) vocabulary and synonyms with spaced flashcards, Wordbank priorities, and study games.',
   },
 };

@@ -1,7 +1,8 @@
 export const APP_CONFIG = {
-  appName: 'ISEE Middle Study Master',
+  appName: 'ISEE Middle VocabMaster',
+  programKey: 'isee-middle',
   shortName: 'ISEE Middle',
-  brandName: 'ISEE Middle Study Master',
+  brandName: 'ISEE Middle VocabMaster',
   appId: 'com.javenly.iseemiddle',
   port: 3003,
   tagline: 'ISEE Middle · Grades 7–8 Vocabulary',
